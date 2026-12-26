@@ -174,6 +174,7 @@ leetCodeQuestions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/abhishekharshit928/LeetCode-/tree/main/0022-generate-parentheses/) | Medium |
+| [0070-climbing-stairs](https://github.com/abhishekharshit928/LeetCode-/tree/main/0070-climbing-stairs/) | Easy |
 | [0542-01-matrix](https://github.com/abhishekharshit928/LeetCode-/tree/main/0542-01-matrix/) | Medium |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/abhishekharshit928/LeetCode-/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/abhishekharshit928/LeetCode-/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -189,6 +190,7 @@ leetCodeQuestions
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/abhishekharshit928/LeetCode-/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/abhishekharshit928/LeetCode-/tree/main/0009-palindrome-number/) | Easy |
+| [0070-climbing-stairs](https://github.com/abhishekharshit928/LeetCode-/tree/main/0070-climbing-stairs/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -359,4 +361,8 @@ leetCodeQuestions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/abhishekharshit928/LeetCode-/tree/main/1192-critical-connections-in-a-network/) | Hard |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/abhishekharshit928/LeetCode-/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
