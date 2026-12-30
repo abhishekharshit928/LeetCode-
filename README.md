@@ -176,6 +176,7 @@ leetCodeQuestions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/abhishekharshit928/LeetCode-/tree/main/0022-generate-parentheses/) | Medium |
+| [0062-unique-paths](https://github.com/abhishekharshit928/LeetCode-/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/abhishekharshit928/LeetCode-/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/abhishekharshit928/LeetCode-/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/abhishekharshit928/LeetCode-/tree/main/0213-house-robber-ii/) | Medium |
@@ -194,6 +195,7 @@ leetCodeQuestions
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/abhishekharshit928/LeetCode-/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/abhishekharshit928/LeetCode-/tree/main/0009-palindrome-number/) | Easy |
+| [0062-unique-paths](https://github.com/abhishekharshit928/LeetCode-/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/abhishekharshit928/LeetCode-/tree/main/0070-climbing-stairs/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -369,4 +371,8 @@ leetCodeQuestions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/abhishekharshit928/LeetCode-/tree/main/0070-climbing-stairs/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/abhishekharshit928/LeetCode-/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->
