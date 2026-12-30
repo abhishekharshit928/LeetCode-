@@ -1,32 +1,25 @@
 class Solution {
 
-    private static int findUnique(int r, int c, int obstacleGrid[][], int dp[][]) {
+    // private static int findUnique(int r, int c, int obstacleGrid[][], int dp[][]) {
 
-        // Out of bounds
-        if (r < 0 || c < 0) {
-            return 0;
-        }
+    //     if (r < 0 || c < 0) {
+    //         return 0;
+    //     }
+    //     if (obstacleGrid[r][c] == 1) {
+    //         return 0;
+    //     }
+    //     if (r == 0 && c == 0) {
+    //         return 1;
+    //     }
+    //     if (dp[r][c] != -1) {
+    //         return dp[r][c];
+    //     }
 
-        // If current cell contains an obstacle
-        if (obstacleGrid[r][c] == 1) {
-            return 0;
-        }
+    //     int up = findUnique(r - 1, c, obstacleGrid, dp);
+    //     int left = findUnique(r, c - 1, obstacleGrid, dp);
 
-        // Starting point
-        if (r == 0 && c == 0) {
-            return 1;
-        }
-
-        // Already calculated
-        if (dp[r][c] != -1) {
-            return dp[r][c];
-        }
-
-        int up = findUnique(r - 1, c, obstacleGrid, dp);
-        int left = findUnique(r, c - 1, obstacleGrid, dp);
-
-        return dp[r][c] = up + left;
-    }
+    //     return dp[r][c] = up + left;
+    // }
 
     public int uniquePathsWithObstacles(int[][] obstacleGrid) {
 
@@ -39,6 +32,27 @@ class Solution {
             Arrays.fill(rows, -1);
         }
 
-        return findUnique(m - 1, n - 1, obstacleGrid, dp);
+        for(int i = 0 ; i < m ; i++){
+            for(int j = 0 ; j < n ; j++){
+                if(obstacleGrid[i][j] == 1) dp[i][j] = 0;
+                else{
+
+                    if(i == 0 && j == 0 ) dp[i][j] = 1;
+                    else{
+                        int right = 0;
+                    int left = 0;
+                
+                    if(i > 0)  right = dp[i-1][j];
+                    if(j > 0)  left =  dp[i][j-1];
+
+                    dp[i][j] = right + left;
+                    }
+
+                }
+                
+
+            }
+        }
+        return dp[m-1][n-1];
     }
 }
