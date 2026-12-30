@@ -102,6 +102,7 @@ leetCodeQuestions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/abhishekharshit928/LeetCode-/tree/main/0001-two-sum/) | Easy |
+| [0063-unique-paths-ii](https://github.com/abhishekharshit928/LeetCode-/tree/main/0063-unique-paths-ii/) | Medium |
 | [0130-surrounded-regions](https://github.com/abhishekharshit928/LeetCode-/tree/main/0130-surrounded-regions/) | Medium |
 | [0198-house-robber](https://github.com/abhishekharshit928/LeetCode-/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/abhishekharshit928/LeetCode-/tree/main/0200-number-of-islands/) | Medium |
@@ -177,6 +178,7 @@ leetCodeQuestions
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/abhishekharshit928/LeetCode-/tree/main/0022-generate-parentheses/) | Medium |
 | [0062-unique-paths](https://github.com/abhishekharshit928/LeetCode-/tree/main/0062-unique-paths/) | Medium |
+| [0063-unique-paths-ii](https://github.com/abhishekharshit928/LeetCode-/tree/main/0063-unique-paths-ii/) | Medium |
 | [0070-climbing-stairs](https://github.com/abhishekharshit928/LeetCode-/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/abhishekharshit928/LeetCode-/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/abhishekharshit928/LeetCode-/tree/main/0213-house-robber-ii/) | Medium |
@@ -218,6 +220,7 @@ leetCodeQuestions
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0063-unique-paths-ii](https://github.com/abhishekharshit928/LeetCode-/tree/main/0063-unique-paths-ii/) | Medium |
 | [0130-surrounded-regions](https://github.com/abhishekharshit928/LeetCode-/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/abhishekharshit928/LeetCode-/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/abhishekharshit928/LeetCode-/tree/main/0542-01-matrix/) | Medium |
