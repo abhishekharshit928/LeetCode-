@@ -46,44 +46,83 @@ class Solution {
     //     return min;
     // }
 
-    public int minFallingPathSum(int[][] matrix) {
+// tabulation solution....
+    // public int minFallingPathSum(int[][] matrix) {
+    //     int n = matrix.length;
+    //     int m = matrix[0].length;
+
+    //     int ans = Integer.MAX_VALUE;
+
+    //     int[][] dp = new int[n][m];
+
+    //     for (int i = 0; i < n; i++) {
+    //         for (int j = 0; j < m; j++) {
+    //             if (i == 0)
+    //                 dp[i][j] = matrix[i][j];
+
+    //             else {
+    //                 int up = Integer.MAX_VALUE;
+    //                 int left = Integer.MAX_VALUE;
+    //                 int right = Integer.MAX_VALUE;
+    //                 if (i > 0)
+    //                     up = dp[i - 1][j];
+
+    //                 if (j > 0)
+    //                     left = dp[i - 1][j - 1];
+    //                 if (j < m - 1)
+    //                     right = dp[i - 1][j + 1];
+
+    //                 dp[i][j] = Math.min(up, Math.min(left, right)) + matrix[i][j];
+    //             }
+    //         }
+    //     }
+    //     for (int j = 0; j < m; j++) {
+    //         ans = Math.min(ans, dp[n - 1][j]);
+    //     }
+    //     return ans;
+    // }
+
+
+
+
+//space optimization.....
+     public int minFallingPathSum(int[][] matrix) {
         int n = matrix.length;
         int m = matrix[0].length;
 
         int ans = Integer.MAX_VALUE;
-        // int prev[]  = new int[m];
+        int prev[]  = new int[m];
 
-        // for(int i = 0 ; i < m ; i++){
-        //     prev[i] = grid[0][i];
-        // } 
+        Arrays.fill(prev,0);
 
         int[][] dp = new int[n][m];
 
         for (int i = 0; i < n; i++) {
-            // int curr[] = new int[m];
+            int curr[] = new int[m];
 
             for (int j = 0; j < m; j++) {
                 if (i == 0)
-                    dp[i][j] = matrix[i][j];
+                    curr[j] = matrix[i][j];
 
                 else {
                     int up = Integer.MAX_VALUE;
                     int left = Integer.MAX_VALUE;
                     int right = Integer.MAX_VALUE;
                     if (i > 0)
-                        up = dp[i - 1][j];
+                        up = prev[j];
 
                     if (j > 0)
-                        left = dp[i - 1][j - 1];
+                        left = prev[j-1];
                     if (j < m - 1)
-                        right = dp[i - 1][j + 1];
+                        right = prev[j+1];
 
-                    dp[i][j] = Math.min(up, Math.min(left, right)) + matrix[i][j];
+                    curr[j] = Math.min(up, Math.min(left, right)) + matrix[i][j];
                 }
             }
+            prev = curr;
         }
         for (int j = 0; j < m; j++) {
-            ans = Math.min(ans, dp[n - 1][j]);
+            ans = Math.min(ans,prev[j]);
         }
         return ans;
     }
