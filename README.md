@@ -120,6 +120,7 @@ leetCodeQuestions
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/abhishekharshit928/LeetCode-/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1020-number-of-enclaves](https://github.com/abhishekharshit928/LeetCode-/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/abhishekharshit928/LeetCode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1463-cherry-pickup-ii](https://github.com/abhishekharshit928/LeetCode-/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/abhishekharshit928/LeetCode-/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhishekharshit928/LeetCode-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/abhishekharshit928/LeetCode-/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -194,6 +195,7 @@ leetCodeQuestions
 | [0931-minimum-falling-path-sum](https://github.com/abhishekharshit928/LeetCode-/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/abhishekharshit928/LeetCode-/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/abhishekharshit928/LeetCode-/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
+| [1463-cherry-pickup-ii](https://github.com/abhishekharshit928/LeetCode-/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/abhishekharshit928/LeetCode-/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
@@ -238,6 +240,7 @@ leetCodeQuestions
 | [0994-rotting-oranges](https://github.com/abhishekharshit928/LeetCode-/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/abhishekharshit928/LeetCode-/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/abhishekharshit928/LeetCode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1463-cherry-pickup-ii](https://github.com/abhishekharshit928/LeetCode-/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/abhishekharshit928/LeetCode-/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
