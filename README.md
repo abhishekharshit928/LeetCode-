@@ -81,6 +81,7 @@ leetCodeQuestions
 | [0173-binary-search-tree-iterator](https://github.com/abhishekharshit928/LeetCode-/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/abhishekharshit928/LeetCode-/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/abhishekharshit928/LeetCode-/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
+| [0278-first-bad-version](https://github.com/abhishekharshit928/LeetCode-/tree/main/0278-first-bad-version/) | Easy |
 | [0450-delete-node-in-a-bst](https://github.com/abhishekharshit928/LeetCode-/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhishekharshit928/LeetCode-/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/abhishekharshit928/LeetCode-/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
@@ -390,4 +391,8 @@ leetCodeQuestions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhishekharshit928/LeetCode-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/abhishekharshit928/LeetCode-/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
