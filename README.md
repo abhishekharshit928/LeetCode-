@@ -120,6 +120,7 @@ leetCodeQuestions
 | [1020-number-of-enclaves](https://github.com/abhishekharshit928/LeetCode-/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/abhishekharshit928/LeetCode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/abhishekharshit928/LeetCode-/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/abhishekharshit928/LeetCode-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/abhishekharshit928/LeetCode-/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/abhishekharshit928/LeetCode-/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/abhishekharshit928/LeetCode-/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -147,6 +148,7 @@ leetCodeQuestions
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhishekharshit928/LeetCode-/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0721-accounts-merge](https://github.com/abhishekharshit928/LeetCode-/tree/main/0721-accounts-merge/) | Medium |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/abhishekharshit928/LeetCode-/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/abhishekharshit928/LeetCode-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -268,6 +270,7 @@ leetCodeQuestions
 | [0127-word-ladder](https://github.com/abhishekharshit928/LeetCode-/tree/main/0127-word-ladder/) | Hard |
 | [0721-accounts-merge](https://github.com/abhishekharshit928/LeetCode-/tree/main/0721-accounts-merge/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/abhishekharshit928/LeetCode-/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/abhishekharshit928/LeetCode-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -383,4 +386,8 @@ leetCodeQuestions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/abhishekharshit928/LeetCode-/tree/main/0062-unique-paths/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/abhishekharshit928/LeetCode-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
