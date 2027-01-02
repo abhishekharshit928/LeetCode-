@@ -155,6 +155,7 @@ leetCodeQuestions
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/abhishekharshit928/LeetCode-/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0721-accounts-merge](https://github.com/abhishekharshit928/LeetCode-/tree/main/0721-accounts-merge/) | Medium |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/abhishekharshit928/LeetCode-/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/abhishekharshit928/LeetCode-/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhishekharshit928/LeetCode-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -285,6 +286,7 @@ leetCodeQuestions
 | [0127-word-ladder](https://github.com/abhishekharshit928/LeetCode-/tree/main/0127-word-ladder/) | Hard |
 | [0721-accounts-merge](https://github.com/abhishekharshit928/LeetCode-/tree/main/0721-accounts-merge/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/abhishekharshit928/LeetCode-/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/abhishekharshit928/LeetCode-/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhishekharshit928/LeetCode-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
